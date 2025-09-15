@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Filter Panel</title>
+  <link rel="stylesheet" href="style.css">
+  <link href='https://fonts.googleapis.com/css?family=Roboto' rel='stylesheet'>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="Navbar">
+    <img src="Assets/Logo.png" alt="logo" />
+  </div>
+
+  <div class="page-navigation">
+    <div class="nav item-1" style="gap: 6px">Overview<i class="fas fa-caret-down"
+        style="font-size:14px; margin-left:6px;"></i></div>
+    <div class="nav item-2">Requirements</div>
+    <div class="nav item-3">Released</div>
+    <div class="nav item-4">Modules</div>
+    <div class="nav item-5" style="gap: 6px">Test Cases<i class="fas fa-caret-down"
+        style="font-size:14px; margin-left:6px;"></i></div>
+    <div class="nav item-6">Test Runs</div>
+    <div class="nav item-7">Test Plans</div>
+    <div class="nav item-8" style="gap: 6px">Issues<i class="fas fa-caret-down"
+        style="font-size:14px; margin-left:6px;"></i></div>
+    <div class="nav item-9">Timesheet</div>
+    <div class="nav item-10" style="gap: 6px">Integration Issues<i class="fas fa-caret-down"
+        style="font-size:14px; margin-left:6px;"></i></div>
+    <div class="nav item-11">Reports</div>
+    <div class="nav item-12">Project Integration Mapping</div>
+    <div class="nav item-13" style="gap: 6px">Activity log<i class="fas fa-caret-down"
+        style="font-size:14px; margin-left:6px;"></i></div>
+  </div>
+
+
+  <div class="main-container">
+    <div class="left-container">
+
+      <div class="primary-header">
+
+        <div class="title-text"><span class="titles">Issues</span>
+        </div>
+        <div class="actionItems">
+          <img id="my-img" src="Assets/Calendar Icon.svg" alt="calender"><span class="customText">Calendar</span>
+          <img id="my-img" src="Assets/Reports Icon.svg" alt="reports"><span class="customText">Reports</span>
+          <img id="my-img1" src="Assets/Refresh Icon.svg" alt="refresh">
+          <img id="my-img1" src="Assets/Share Icon.svg" alt="share">
+          <img id="my-img1" src="Assets/more.svg" alt="more">
+          <button class="gradient-btn">
+            <img src="Assets/Add Icon.svg" class="btn-icon" alt="icon" /> Add Issues
+          </button>
+        </div>
+      </div>
+
+
+
+
+      <div class="secondary-header">
+        <div class="quick-search">
+
+
+          <div class="search-bar">
+            <input type="text" placeholder="Search">
+            <img src="Assets/Search Icon.svg" alt="Search Icon">
+          </div>
+          <div class="search-bar">
+            <input type="text" placeholder="Search">
+            <img src="Assets/Search Icon.svg" alt="Search Icon">
+          </div>
+
+          <button class="filter-btn">
+            <img src="Assets/Filter Icon.svg" alt="Filter Icon" class="filter-icon">
+            Filter
+          </button>
+
+          <div class="dropdown1-btn">
+            <span>Sort</span>
+            <img src="Assets/Chevron-down Icon.svg" alt="Sort Icon" style="width:20px; height:20px;">
+          </div>
+        </div>
+
+        <div class="pagination">
+          <a href="#">
+            <img src="Assets/lChevron Icon.svg" alt="icon">
+          </a>
+          <a class="active" href="#">1</a>
+          <a href="#">
+            <img src="Assets/rChevron Icon.svg" alt="icon">
+          </a>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table class="unique-table">
+          <thead>
+            <tr>
+              <th><input type="checkbox" style="width:18px;height:18px;"></th>
+              <th><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></th>
+              <th>Title</th>
+              <th>Created By</th>
+              <th>Assigned To</th>
+              <th>Status</th>
+              <th>Priority</th>
+              <th>Created Date</th>
+              <th>Actions</th>
+              <th>Module</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+            <tr>
+              <td><input type="checkbox" style="width:18px;height:18px;"></td>
+              <td><img src="Assets/Bug Icon.svg" alt="Bug" class="icon-img"></td>
+              <td>Login Issue causing error when credentials are invalid</td>
+              <td>shamshiya</td>
+              <td>priya</td>
+              <td>
+                <div class="chip status-assigned">Assigned <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>
+                <div class="chip priority-high">High <img src="Assets/Chevron-down Icon.svg" alt="icon"></div>
+              </td>
+              <td>2025-09-15</td>
+              <td class="actions">
+                <img src="Assets/Timesheet.svg" alt="More" title="timesheet">
+                <img src="Assets/Edit.svg" alt="Edit" title="Edit">
+                <img src="Assets/View.svg" alt="View" title="View">
+                <img src="Assets/Delete.svg" alt="Delete" title="Delete">
+
+              </td>
+              <td>Authentication</td>
+            </tr>
+
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="right-container">
+      <div class="filter-header">
+        <span class="chevron">
+          <img src="Assets/lChevron Icon.svg" style="width:20px; height:20px;margin-top: 6px;" alt="arrow">
+        </span>
+        <span class="title">Filter</span>
+        <span class="clear" style="font-size: 14px;text-decoration: underline;">Clear</span>
+      </div>
+      <div class="filter-panel">
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Category
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Bug</label>
+            <label><input type="checkbox"> Summary</label>
+            <label><input type="checkbox"> Subtask</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Status
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Priority
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Severity
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Bug Type
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Assignee
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Created by
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Environment
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Release
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+        <div class="filter-dropdown">
+          <div class="dropdown-header">
+            Module
+            <img src="Assets/Chevron-down Icon.svg" alt="arrow">
+          </div>
+          <div class="dropdown-content">
+            <input type="text" class="dropdown-search" placeholder="Search...">
+            <label><input type="checkbox"> Option 1</label>
+            <label><input type="checkbox"> Option 2</label>
+            <label><input type="checkbox"> Option 2</label>
+          </div>
+        </div>
+
+
+
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
